@@ -1,12 +1,20 @@
 {
   "Meta": {
-    "title": "Muhammad Gueye — Software Engineer",
-    "description": "Software engineer specializing in WordPress, React and Next.js. 30+ web projects shipped."
+    "title": "Ahmad GUEYE — Product Engineer · AI-native",
+    "description": "Product Engineer, co-founder & Founding Engineer at Webikoo. I design polished products, direct the AI that builds them, and make sure they hold up in production."
   },
   "Nav": {
-    "home": "home",
-    "projects": "projects",
-    "blog": "blog"
+    "home": "Home",
+    "work": "Work",
+    "archive": "Archive",
+    "path": "Path",
+    "notes": "Notes",
+    "contact": "Contact",
+    "skip": "Skip to content",
+    "cta": "Contact me",
+    "reach": "Get in touch",
+    "open": "Open menu",
+    "close": "Close menu"
   },
   "Language": {
     "label": "Language",
@@ -18,173 +26,392 @@
     "toDark": "Switch to dark mode"
   },
   "Hero": {
-    "available": "Let's work together",
-    "bio": "I design and ship web experiences — 40+ projects delivered for agencies and founders.",
-    "emailMe": "Email me"
-  },
-  "Footer": {
-    "contact": "Contact",
-    "title": "Let's talk about your project",
-    "subtitle": "Prefer email? Reach me directly — I usually reply within a day.",
-    "emailMe": "Email me",
-    "role": "Software Engineer"
-  },
-  "Tech": {
-    "title": "What I build with",
-    "description": "Languages, frameworks, and tools I use to design and ship products.",
-    "categories": {
-      "all": "All",
-      "fullstack": "Fullstack",
-      "frontend": "Frontend",
-      "backend": "Backend",
-      "design": "UX/UI",
-      "tools": "Tools",
-      "cms": "CMS",
-      "ai": "AI"
-    },
-    "skills": {
-      "React": "Interactive UIs and reusable components.",
-      "Angular": "Structured apps with a clear architecture.",
-      "NestJS": "Scalable Node APIs with a clear architecture.",
-      "Nextjs": "React apps with routing, SSR, and APIs.",
-      "Tailwind": "Utility-first CSS for fast, consistent UI.",
-      "Bootstrap": "Ready-made layout and UI patterns.",
-      "SASS": "Maintainable styles with variables and mixins.",
-      "HTML": "Semantic structure for accessible pages.",
-      "CSS": "Layout, motion, and visual polish.",
-      "JavaScript": "Logic and interactivity across the stack.",
-      "Laravel": "PHP backends, APIs, and admin tools.",
-      "ReactNative": "Cross-platform mobile apps with React.",
-      "MySQL": "Relational data for structured products.",
-      "MongoDB": "Flexible documents when the schema evolves.",
-      "Nodejs": "Server-side JavaScript and tooling.",
-      "WordPress": "Content sites, themes, and custom builds.",
-      "Elementor": "Visual page building on WordPress.",
-      "npm": "Package management for JS projects.",
-      "Trello": "Kanban boards to track delivery.",
-      "Slack": "Team chat and async collaboration.",
-      "PostgreSQL": "Reliable SQL for production data.",
-      "GitHub": "Code hosting, reviews, and CI.",
-      "Git": "Version control for every project.",
-      "Figma": "UI design, prototypes, and handoff.",
-      "WebStorm": "Deep IDE for JS and fullstack work.",
-      "VSCode": "Everyday editor for coding and debug.",
-      "Express": "Lightweight Node APIs and servers.",
-      "Cursor": "AI-assisted coding in the editor.",
-      "ChatGPT": "Drafting, research, and problem-solving.",
-      "Claude": "Writing, reasoning, and code review."
+    "eyebrow": "Product Engineer · AI-native",
+    "title": "I design polished products, direct the AI that builds them, and make sure they <hl>hold up in production</hl>.",
+    "intro": "A software engineer by training, I wrote code by hand for years. Today I start from the problem, design, direct AI agents and check what ships to production.",
+    "role": "Co-founder & Founding Engineer",
+    "at": "at",
+    "based": "Dakar, Senegal",
+    "ctaWork": "See the case studies",
+    "ctaContact": "Get in touch",
+    "stats": {
+      "projects": "projects shipped",
+      "years": "years of professional experience",
+      "hackathon": "place at the Museum of Black Civilisations hackathon"
     }
   },
-  "Projects": {
-    "title": "Projects",
-    "homeDescription": "Selected work across product and client sites.",
-    "pageDescription": "A selection of product and client work I've shipped.",
-    "allProjects": "All projects",
-    "emptyFiltered": "No projects match these filters.",
-    "emptySoon": "Projects will be updated soon.",
-    "types": {
-      "all": "All",
-      "client": "Client",
-      "personal": "Personal"
-    },
-    "status": {
-      "inProgress": "In progress"
-    },
+  "Capabilities": {
+    "eyebrow": "What I do",
+    "title": "From problem to production, without losing <hl>the details</hl>.",
     "items": {
-      "amnafi": "E-commerce for a supermarket",
-      "pacta": "Trusted counsel for Africa's digital economy",
-      "ominis": "Beauty & health products delivered in Dakar",
-      "bayan": "Learn Islam with clarity and ease",
-      "transition": "Brand site for a quality consultancy",
-      "stek": "Media site for a talk show brand",
-      "jaba": "Farm-to-consumer marketplace",
-      "dna": "Site for Dakar Network Angels",
-      "webikoo": "Agency website",
-      "takku": "Pomodoro focus app"
-    }
-  },
-  "ProjectDetail": {
-    "liveUnavailable": "Live site not available yet",
-    "contentSoon": "Content will be added soon.",
-    "jabaDescription": "Jaba is an online platform for selling agricultural crops. It is an initiative to connect local farmers with consumers, providing a convenient and efficient solution for buying and selling fresh, quality produce.",
-    "cburgerDescription": "CBurger is an online burger ordering & fast-food management platform. It allows the customer to order a burger and the manager is able to treat the order, change the status and notify the customer via email."
-  },
-  "Path": {
-    "educationTitle": "Education",
-    "educationDescription": "Degrees and certifications",
-    "experienceTitle": "Experience",
-    "experienceDescription": "Where I've been building lately"
-  },
-  "Education": {
-    "degreesLabel": "Degrees",
-    "certificatesLabel": "Certificates",
-    "degrees": {
-      "master": {
-        "degree": "Master's degree",
-        "field": "Software engineering",
-        "school": "Higher Institute of Computer Science",
-        "period": "Feb. 2025 — Dec. 2026"
+      "product": {
+        "title": "Product",
+        "text": "I start from the problem, not the feature. I suggest alternatives when they serve the need better, split work into versions that fit the budget, and look at real usage to iterate."
       },
-      "bachelor": {
-        "degree": "Bachelor's degree",
-        "field": "Software engineering",
-        "school": "Higher Institute of Computer Science",
-        "period": "Oct. 2023 — Oct. 2024"
+      "design": {
+        "title": "Design",
+        "text": "A demanding eye for interfaces. I design and prototype with Claude, and move to Figma or Canva when it needs to go further."
       },
-      "technical": {
-        "degree": "Technical degree",
-        "field": "Software engineering",
-        "school": "Polytechnical School of Dakar",
-        "period": "Oct. 2020 — Oct. 2022"
+      "engineering": {
+        "title": "Engineering",
+        "text": "Architecture, tech choices, web, mobile and back-office. Years of hand-written code in React, Angular, Next.js and NestJS: that is what lets me direct the AI that writes it today."
+      },
+      "production": {
+        "title": "Production",
+        "text": "Automated tests, typing, linters, dependency scans and staging before every release. Payments and authentication tested closely, then looked after over time."
       }
     },
-    "certificates": {
-      "js": "JavaScript Algorithms & Data Structures",
-      "responsive": "Responsive Web Design"
+    "proof": "Case studies"
+  },
+  "Work": {
+    "eyebrow": "Case studies",
+    "title": "Products shipped, with <hl>my exact role</hl>.",
+    "intro": "A selection of projects delivered at Webikoo and on my own. For each one: the context, the constraints, what I did, and how it turned out.",
+    "viewCase": "Read the case study",
+    "allWork": "All case studies",
+    "status": {
+      "beta": "Beta",
+      "live": "Live",
+      "ongoing": "Ongoing",
+      "award": "Awarded"
     }
   },
-  "Experience": {
-    "fullTime": "Full-time",
-    "collaborations": "Collaborations",
-    "collaborator": "Collaborator",
-    "now": "now",
+  "Method": {
+    "eyebrow": "How I work",
+    "title": "From hand-written to <hl>AI</hl>.",
+    "intro": "My job changed in just a few years. Three projects tell that story.",
+    "steps": {
+      "hand": {
+        "era": "Before",
+        "project": "SportsPass",
+        "text": "Mobile apps in React Native and Expo, written by hand, feature by feature. AI wasn't part of how I worked yet."
+      },
+      "switch": {
+        "era": "The switch",
+        "project": "Sama Chef",
+        "text": "Sole developer on an ERP, tight deadlines. I was already using ChatGPT and Claude to generate snippets and debug faster. Then I switch to Cursor: the AI writes straight into the project."
+      },
+      "native": {
+        "era": "Today",
+        "project": "Taalib",
+        "text": "A platform taken from A to Z: thinking, wireframes, design, then development harnessing the power of AI, all the way to production."
+      }
+    },
+    "pipelineTitle": "The workflow, from idea to production",
+    "pipeline": {
+      "idea": {
+        "title": "Idea",
+        "text": "Understand the need, challenge the request, split into versions."
+      },
+      "design": {
+        "title": "Design",
+        "text": "Prototypes with Claude, then Figma or Canva to go further."
+      },
+      "build": {
+        "title": "Build",
+        "text": "Architecture in place, clear specs, AI agents executing."
+      },
+      "verify": {
+        "title": "Verify",
+        "text": "Tests, cross-AI review, linters, scans, manual review of critical parts."
+      },
+      "ship": {
+        "title": "Ship",
+        "text": "Staging, release, follow-up and fixes."
+      }
+    }
+  },
+  "ArchiveTeaser": {
+    "eyebrow": "And more",
+    "title": "<hl>40+</hl> projects: websites, e-commerce, business tools, concepts.",
+    "more": "And {count} more in the archive",
+    "contexts": {
+      "webikoo": "At Webikoo",
+      "takeover": "Takeover",
+      "concept": "Own initiative"
+    }
+  },
+  "PathTeaser": {
+    "eyebrow": "Path",
+    "title": "A software engineer by training, a <hl>builder</hl> by habit.",
+    "text": "Almost five years shipping products in real conditions, from websites to ERPs, mobile apps and marketplaces.",
+    "cta": "Read my path",
+    "workTitle": "Experience",
+    "educationTitle": "Education",
+    "work": [
+      {
+        "period": "2022 — 2025",
+        "place": "Galsen Digital",
+        "role": "Fullstack developer"
+      },
+      {
+        "period": "2025 — 2026",
+        "place": "Dican",
+        "role": "Web developer (collaborator): websites and UX/UI design"
+      },
+      {
+        "period": "Since 2025",
+        "place": "Webikoo",
+        "role": "Co-founder & Founding Engineer",
+        "current": true
+      },
+      {
+        "period": "Since 2025",
+        "place": "Bayān",
+        "role": "Founder",
+        "current": true
+      }
+    ],
+    "education": [
+      {
+        "period": "2020 — 2022",
+        "place": "Polytechnic School of Dakar",
+        "role": "Higher Technician Diploma in computer science"
+      },
+      {
+        "period": "2023 — 2026",
+        "place": "Institut Supérieur d'Informatique",
+        "role": "Bachelor's then master's in software engineering, about to be completed"
+      }
+    ]
+  },
+  "Notes": {
+    "eyebrow": "Notes",
+    "title": "What I learn while building.",
+    "cta": "All notes",
+    "latest": "Latest note"
+  },
+  "Contact": {
+    "eyebrow": "Contact",
+    "title": "A project, a collaboration, <hl>an idea</hl>?",
+    "text": "Write to me directly. I usually reply within 24 hours.",
+    "emailMe": "Email me",
+    "copy": "Copy",
+    "copied": "Copied",
+    "rights": "All rights reserved.",
+    "backTop": "Back to top",
+    "demo": {
+      "title": "New message",
+      "to": "To",
+      "subject": "Subject",
+      "send": "Send",
+      "sent": "Sent",
+      "messages": [
+        {
+          "subject": "An app idea",
+          "body": "Hi Ahmad, I have an idea for an app and I'd love to talk it through with you."
+        },
+        {
+          "subject": "Our website redesign",
+          "body": "Hi Ahmad, our website needs a redesign. Could we talk about it this week?"
+        },
+        {
+          "subject": "Product Engineer",
+          "body": "Hey Ahmad, we're looking for a Product Engineer to join our team. Your profile caught our eye."
+        }
+      ]
+    }
+  },
+  "Case": {
+    "back": "All case studies",
+    "role": "My role",
+    "context": "Setting",
+    "disciplines": "Disciplines",
+    "links": "Links",
+    "noLink": "Not public",
+    "situation": "Context",
+    "work": "What I did",
+    "constraints": "Constraints",
+    "outcome": "Outcome",
+    "ai": "With AI",
+    "next": "Next project"
+  },
+  "Archive": {
+    "eyebrow": "Archive",
+    "title": "All <hl>work</hl>.",
+    "intro": "Websites delivered at Webikoo, takeovers, creative proposals, collaborations and other projects. The detailed stories are in the case studies.",
+    "filterAll": "All",
+    "count": "{count, plural, one {# project} other {# projects}}",
+    "visit": "Visit",
+    "status": {
+      "inProgress": "In progress",
+      "offline": "Offline"
+    },
+    "confidentialTitle": "Confidential projects",
+    "confidentialText": "I've also worked on platforms for public institutions. They're covered by confidentiality, so they don't appear here."
+  },
+  "WorkPage": {
+    "eyebrow": "Work",
+    "title": "Projects, told <hl>in detail</hl>.",
+    "count": "{count, plural, one {# case study} other {# case studies}}",
+    "archiveEyebrow": "Archive",
+    "archiveTitle": "And {count}+ more projects shipped",
+    "archiveText": "Websites, e-commerce, business tools, concepts: the full list, with filters."
+  },
+  "Groups": {
+    "webikoo": "Webikoo websites",
+    "takeover": "Takeovers",
+    "concept": "Creative proposals",
+    "dican": "Dican collaborations",
+    "earlier": "Other projects"
+  },
+  "GroupNotes": {
+    "concept": "Concepts I proposed on my own initiative, not client orders.",
+    "dican": "One-off missions as a collaborator.",
+    "webikoo": "Built entirely by me at Webikoo."
+  },
+  "Kinds": {
+    "website": "Website",
+    "ecommerce": "E-commerce",
+    "media": "Media",
+    "portal": "Portal",
+    "tool": "Business tool",
+    "concept": "Concept",
+    "app": "App",
+    "handcoded": "My first code"
+  },
+  "Disciplines": {
+    "product": "Product",
+    "design": "Design",
+    "ai": "AI",
+    "data": "Usage data",
+    "mobile": "Mobile",
+    "web": "Web",
+    "payment": "Payments",
+    "architecture": "Architecture",
+    "audit": "Audit",
+    "i18n": "Internationalisation",
+    "security": "Security",
+    "ecommerce": "E-commerce",
+    "ux": "UX",
+    "erp": "ERP"
+  },
+  "Contexts": {
+    "webikoo": "Webikoo",
+    "dican": "Dican",
+    "personal": "Personal project",
+    "freelance": "Freelance",
+    "bayan": "Bayān",
+    "school": "School project",
+    "thesis": "Bachelor's thesis project"
+  },
+  "Path": {
+    "eyebrow": "Path",
+    "title": "An engineer by training, a <hl>builder</hl> by habit.",
+    "intro": "Almost five years shipping products in real conditions, from websites to ERPs, mobile apps and marketplaces. And a way of working that AI has deeply changed.",
+    "experienceTitle": "Experience",
+    "educationTitle": "Education",
+    "stackTitle": "What I work with",
+    "stackIntro": "The tools and technologies I know. Today, most of the code is written by AI agents that I direct and verify.",
+    "certificates": "Certificates",
+    "stack": {
+      "design": "Product & design",
+      "ai": "AI workflow",
+      "front": "Front-end",
+      "back": "Back-end & data",
+      "mobile": "Mobile",
+      "cms": "CMS",
+      "quality": "Quality & production"
+    },
+    "stackQuality": [
+      "Automated tests",
+      "Typing",
+      "Linters",
+      "Dependency scans",
+      "Staging",
+      "Git & CI"
+    ],
     "jobs": {
-      "webikoo": {
-        "role": "Founding Engineer",
-        "period": "Aug 2025 — now",
+      "bayan": {
+        "role": "Founder",
+        "period": "2025 — present",
         "highlights": [
-          "Developed and maintained web applications using Angular, NestJS, React Native and WordPress",
-          "Leading a team of developers and designers to deliver high-quality web solutions for clients",
-          "Ensuring projects are completed on time and within budget while maintaining client satisfaction"
+          "Online programme to learn Islam step by step",
+          "Designed and built Taalib, the learning platform (beta), with AI"
         ]
       },
-      "galsen": {
-        "role": "Fullstack Developer",
-        "period": "Jul 2022 — Aug 2025",
+      "webikoo": {
+        "role": "Co-founder & Founding Engineer",
+        "period": "Aug 2025 — present",
         "highlights": [
-          "Designed and developed websites and apps with WordPress, React, Angular, Tailwind, and the MERN stack",
-          "Participated in the creation of multiple mobile apps",
-          "Built 30+ custom websites with WordPress, Elementor, React, Angular, and Node.js"
+          "Architecture and development of web and mobile apps, from product to launch",
+          "Leading a team of developers and designers",
+          "2nd place at the Museum of Black Civilisations hackathon"
         ]
       },
       "dican": {
-        "role": "Web Developer",
-        "period": "Oct 2025 — now",
+        "role": "Web developer (collaborator)",
+        "period": "Oct 2025 — Mar 2026",
         "highlights": [
-          "Develop websites",
+          "Website development",
           "UX/UI design with Figma"
         ]
+      },
+      "galsen": {
+        "role": "Full-stack developer",
+        "period": "Jul 2022 — Aug 2025",
+        "highlights": [
+          "30+ custom websites with WordPress, Elementor, React, Angular and Node.js",
+          "Took part in building several mobile apps",
+          "Trained about ten clients and their teams on WordPress, Elementor, WooCommerce and Figma"
+        ]
       }
-    }
+    },
+    "degrees": {
+      "master": {
+        "degree": "Master's in software engineering",
+        "school": "Institut Supérieur d'Informatique",
+        "period": "2025 — 2026",
+        "status": "being completed"
+      },
+      "bachelor": {
+        "degree": "Professional bachelor's in software engineering",
+        "school": "Institut Supérieur d'Informatique",
+        "period": "2023 — 2024"
+      },
+      "technical": {
+        "degree": "Higher Technician Diploma in computer science",
+        "school": "Polytechnic School of Dakar",
+        "period": "2020 — 2022"
+      }
+    },
+    "certs": {
+      "js": "JavaScript Algorithms & Data Structures",
+      "responsive": "Responsive Web Design"
+    },
+    "facts": {
+      "place": "Dakar",
+      "langs": "FR / EN",
+      "status": "Available for missions"
+    },
+    "types": {
+      "fullTime": "Full-time",
+      "collab": "Occasional collaboration",
+      "alongside": "Alongside"
+    },
+    "casesLabel": "Case studies"
+  },
+  "Explorations": {
+    "eyebrow": "Explorations",
+    "title": "Prototypes, interfaces and <hl>experiments</hl>.",
+    "intro": "A notebook of prototypes and interfaces designed with Claude, Figma and Canva. The first explorations are coming soon."
   },
   "Blog": {
-    "title": "Read my blog",
-    "description": "I write articles... Well... Sometimes 😂",
-    "empty": "No articles published yet.",
-    "more": "More details",
-    "back": "← Back to blog"
+    "eyebrow": "Notes",
+    "title": "What I learn <hl>while building</hl>.",
+    "description": "Notes on product, design and development in the age of AI.",
+    "empty": "No notes published yet.",
+    "more": "Read",
+    "back": "All notes",
+    "latest": "Latest note",
+    "toc": "Contents",
+    "next": "Next note",
+    "authorText": "I write here about what I learn designing products and working with AI every day."
   },
-  "Gallery": {
-    "soon": "Gallery will be updated very soon"
+  "NotFound": {
+    "eyebrow": "Error 404",
+    "title": "This page doesn't exist, <hl>or not anymore</hl>.",
+    "intro": "The link may come from the previous version of the site. The projects are all still here: start again from the home page, the case studies or the archive.",
+    "home": "Back to home"
   }
 }

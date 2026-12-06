@@ -3,33 +3,34 @@ import Header from "@components/Header";
 import SmoothScroll from "@components/SmoothScroll";
 import ThemeProvider from "@components/ThemeProvider";
 import { routing } from "@i18n/routing";
-import { Outfit, Syne } from "next/font/google";
+import { SITE } from "@lib/site";
+import { Instrument_Sans, JetBrains_Mono } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import Script from "next/script";
 import "@styles/globals.css";
 
-const outfit = Outfit({
+const sans = Instrument_Sans({
   subsets: ["latin"],
-  variable: "--font-body",
+  variable: "--font-sans",
   display: "swap",
 });
 
-const syne = Syne({
+const mono = JetBrains_Mono({
   subsets: ["latin"],
-  weight: ["500", "600", "700"],
-  variable: "--font-display",
+  weight: ["400", "500"],
+  variable: "--font-mono",
   display: "swap",
 });
 
 const themeInitScript = `
 (function() {
+  document.documentElement.classList.add('js');
   try {
     var stored = localStorage.getItem('theme');
     var theme = stored === 'light' || stored === 'dark' ? stored : 'dark';
-    if (theme === 'dark') document.documentElement.classList.add('dark');
-    else document.documentElement.classList.remove('dark');
+    document.documentElement.classList.toggle('dark', theme === 'dark');
   } catch (e) {
     document.documentElement.classList.add('dark');
   }
@@ -44,8 +45,22 @@ export async function generateMetadata({ params }) {
   const { locale } = params;
   const t = await getTranslations({ locale, namespace: "Meta" });
   return {
-    title: t("title"),
+    metadataBase: new URL(SITE.url),
+    title: {
+      default: t("title"),
+      template: `%s — ${SITE.name}`,
+    },
     description: t("description"),
+    openGraph: {
+      title: t("title"),
+      description: t("description"),
+      type: "website",
+      locale: locale === "fr" ? "fr_FR" : "en_US",
+      images: ["/assets/me.webp"],
+    },
+    alternates: {
+      languages: { en: "/en", fr: "/fr" },
+    },
   };
 }
 
@@ -62,10 +77,10 @@ const LocaleLayout = async ({ children, params }) => {
   return (
     <html
       lang={locale}
-      className={`dark ${outfit.variable} ${syne.variable}`}
+      className={`dark ${sans.variable} ${mono.variable}`}
       suppressHydrationWarning
     >
-      <body className={outfit.className}>
+      <body>
         <Script id="theme-init" strategy="beforeInteractive">
           {themeInitScript}
         </Script>
@@ -73,7 +88,7 @@ const LocaleLayout = async ({ children, params }) => {
           <ThemeProvider>
             <SmoothScroll>
               <Header />
-              <main className="box-center pt-4">{children}</main>
+              <main id="main">{children}</main>
               <Footer />
             </SmoothScroll>
           </ThemeProvider>

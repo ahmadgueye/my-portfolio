@@ -1,21 +1,13 @@
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import Link from "next/link";
+import { slugify } from "@lib/slug";
 
 function getNodeText(node) {
   if (typeof node === "string" || typeof node === "number") return String(node);
   if (Array.isArray(node)) return node.map(getNodeText).join("");
   if (node?.props?.children) return getNodeText(node.props.children);
   return "";
-}
-
-function slugify(text) {
-  return text
-    .toLowerCase()
-    .normalize("NFKD")
-    .replace(/[^\w\s-]/g, "")
-    .trim()
-    .replace(/\s+/g, "-");
 }
 
 const MarkdownContent = ({ content }) => {

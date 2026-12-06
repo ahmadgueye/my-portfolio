@@ -18,31 +18,27 @@ const LanguageSwitcher = () => {
     });
   };
 
+  // Plain "FR / EN" text: the current language in full colour, the other one muted.
   return (
-    <div
-      className="border-op flex h-8 items-center rounded-lg p-0.5 text-xs font-medium"
-      role="group"
-      aria-label={t("label")}
-    >
-      {["en", "fr"].map((code) => {
-        const active = locale === code;
-        return (
+    <div className="lang" role="group" aria-label={t("label")}>
+      {["fr", "en"].map((code, i) => (
+        <span key={code} className="contents">
+          {i > 0 && (
+            <span className="lang__sep" aria-hidden="true">
+              /
+            </span>
+          )}
           <button
-            key={code}
             type="button"
             disabled={isPending}
             onClick={() => switchLocale(code)}
-            aria-pressed={active}
-            className={`rounded-md px-2 py-1 transition-colors ${
-              active
-                ? "bg-surface text-foreground"
-                : "text-muted hover:text-foreground"
-            }`}
+            aria-pressed={locale === code}
+            className="lang__btn"
           >
             {t(code)}
           </button>
-        );
-      })}
+        </span>
+      ))}
     </div>
   );
 };

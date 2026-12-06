@@ -4,7 +4,7 @@ description: "Tools and techniques to stay focused as a developer — sleep, dee
 date: "2024-08-19"
 cover: "/assets/blog/productivity.webp"
 
-draft: false
+draft: true
 ---
 
 ## Introduction

@@ -3,7 +3,7 @@ title: "Comment booster sa productivité en 2024 🚀"
 description: "Outils et techniques pour rester concentré en tant que développeur — sommeil, deep work et les bonnes apps."
 date: "2024-08-19"
 cover: "/assets/blog/productivity.webp"
-draft: false
+draft: true
 ---
 
 ## Introduction

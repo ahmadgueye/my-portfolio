@@ -5,13 +5,12 @@ module.exports = {
     "./app/**/*.{js,ts,jsx,tsx,mdx}",
     "./pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./components/**/*.{js,ts,jsx,tsx,mdx}",
+    "./lib/**/*.{js,ts,jsx,tsx}",
   ],
 
   theme: {
     extend: {
       colors: {
-        primary: "",
-        secondary: "",
         background: "var(--bg)",
         foreground: "var(--fg)",
         muted: "var(--muted)",
@@ -21,8 +20,9 @@ module.exports = {
         accent: "var(--accent)",
       },
       fontFamily: {
-        sans: ["var(--font-body)", "Outfit", "sans-serif"],
-        display: ["var(--font-display)", "Syne", "sans-serif"],
+        sans: ["var(--font-sans)", "system-ui", "sans-serif"],
+        mono: ["var(--font-mono)", "ui-monospace", "monospace"],
+        display: ["var(--font-sans)", "system-ui", "sans-serif"],
       },
     },
   },

@@ -1,28 +1,30 @@
-import PathBox from "@components/PathBox";
-import ProjectsBox from "@components/ProjectsBox";
-import TechList from "@components/TechList";
-import Hero from "@components/Hero";
+import ArchiveTeaser from "@components/home/ArchiveTeaser";
+import Capabilities from "@components/home/Capabilities";
+import FeaturedWork from "@components/home/FeaturedWork";
+import Hero from "@components/home/Hero";
+import Method from "@components/home/Method";
+import PathAndNotes from "@components/home/PathAndNotes";
+import LogoMarquee from "@components/LogoMarquee";
 import { setRequestLocale } from "next-intl/server";
 
 const Home = ({ params }) => {
   setRequestLocale(params.locale);
 
   return (
-    <div>
-      <Hero />
-
-      <section className="site-section">
-        <TechList />
-      </section>
-
-      <section className="site-section">
-        <ProjectsBox />
-      </section>
-
-      <section className="site-section">
-        <PathBox />
-      </section>
-    </div>
+    <>
+      {/* First screen: hero, then the client logos anchored at its bottom (trust from the start). */}
+      <div className="hero-screen">
+        <Hero />
+        <section className="border-y border-border py-7 md:py-8">
+          <LogoMarquee />
+        </section>
+      </div>
+      <FeaturedWork />
+      <Capabilities />
+      <Method />
+      <ArchiveTeaser />
+      <PathAndNotes />
+    </>
   );
 };
 

@@ -1,76 +1,61 @@
-import Image from "next/image";
-import Link from "next/link";
+import { SITE } from "@lib/site";
 import { getTranslations } from "next-intl/server";
-
-const EMAIL = "seydinag023@gmail.com";
-
-const socials = [
-  {
-    name: "LinkedIn",
-    href: "https://www.linkedin.com/in/muhammadguey",
-    icon: "/assets/linkedin.svg",
-  },
-  {
-    name: "GitHub",
-    href: "https://github.com/ahmadgueye",
-    icon: "/assets/github.svg",
-  },
-];
+import Arrow from "./ui/Arrow";
+import CopyEmail from "./CopyEmail";
+import MailDemo from "./MailDemo";
+import Reveal from "./ui/Reveal";
+import { richTags } from "./ui/rich";
+import { splitTitle } from "./ui/split";
 
 const Footer = async () => {
-  const t = await getTranslations("Footer");
+  const t = await getTranslations("Contact");
+
+  const title = splitTitle(t.rich("title", richTags));
+  const demo = t.raw("demo");
 
   return (
-    <footer className="box-center site-section">
-      <div className="flex flex-col gap-8">
-        <div className="flex flex-col gap-3 sm:max-w-lg">
-          <p className="text-sm tracking-wide text-muted">{t("contact")}</p>
-          <h2 className="font-display text-2xl font-semibold tracking-tight md:text-3xl">
-            {t("title")}
+    <footer id="contact" className="border-t border-border">
+      <div className="shell grid items-center gap-14 py-20 md:py-28 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-16">
+        <Reveal style={{ "--words": title.count }} className="flex flex-col gap-8">
+          <p className="eyebrow eyebrow-accent">{t("eyebrow")}</p>
+          <h2 className="display max-w-4xl text-[clamp(2.25rem,1.2rem+4vw,4.5rem)]">
+            {title.nodes}
           </h2>
-          <p className="text-sm leading-relaxed text-muted">{t("subtitle")}</p>
-        </div>
-
-        <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-          <div className="flex flex-wrap items-center gap-3">
-            <Link href={`mailto:${EMAIL}`} className="btn-cta">
+          <p className="lead split-follow max-w-xl">{t("text")}</p>
+          <div className="split-follow flex flex-wrap items-center gap-3">
+            <a href={`mailto:${SITE.email}`} className="btn btn-solid">
               {t("emailMe")}
-            </Link>
-            <a
-              href={`mailto:${EMAIL}`}
-              className="text-sm text-muted transition-colors hover:text-foreground"
-            >
-              {EMAIL}
+              <Arrow />
             </a>
+            <CopyEmail email={SITE.email} label={t("copy")} copiedLabel={t("copied")} />
           </div>
+        </Reveal>
 
-          <div className="flex items-center gap-2">
-            {socials.map((social) => (
-              <Link
-                key={social.name}
-                href={social.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex h-10 w-10 items-center justify-center rounded-lg border-op transition-colors hover:bg-surface"
-                aria-label={social.name}
-              >
-                <Image
-                  src={social.icon}
-                  width={20}
-                  height={20}
-                  alt=""
-                  className="theme-icon-invert"
-                />
-              </Link>
-            ))}
-          </div>
-        </div>
+        <Reveal delay={150}>
+          <MailDemo email={SITE.email} labels={demo} messages={demo.messages} />
+        </Reveal>
+      </div>
 
-        <div className="flex items-center justify-between border-t border-[color:var(--border)] pt-6">
-          <p className="text-xs text-muted">
-            © {new Date().getFullYear()} Muhammad Gueye
-          </p>
-          <p className="text-xs text-muted">{t("role")}</p>
+      <div className="shell flex flex-col gap-4 border-t border-border py-6 text-xs text-muted sm:flex-row sm:items-center sm:justify-between">
+        <p>
+          © {new Date().getFullYear()} {SITE.name}. {t("rights")}
+        </p>
+        <div className="flex items-center gap-5">
+          {SITE.socials.map((social) => (
+            <a
+              key={social.name}
+              href={social.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="link-underline hover:text-foreground"
+            >
+              {social.name}
+            </a>
+          ))}
+          <a href="#main" className="link-arrow text-xs text-muted hover:text-foreground">
+            {t("backTop")}
+            <Arrow direction="up" />
+          </a>
         </div>
       </div>
     </footer>
