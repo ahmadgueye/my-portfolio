@@ -704,14 +704,7 @@ body {
   background: var(--surface-2);
 }
 
-.portrait img {
-  filter: grayscale(1) contrast(1.05);
-  transition: filter 0.6s ease;
-}
-
-.portrait:hover img {
-  filter: grayscale(0);
-}
+/* Portraits stay in colour (no hover-only reveal, which touch screens never get). */
 
 /* ------------------------------------------------------------------ */
 /* Cards                                                               */
@@ -2236,10 +2229,10 @@ hr {
   display: flex;
   flex-direction: column;
   gap: 0.35rem;
-  font-size: clamp(1.5rem, 2.2vw, 2rem);
+  font-size: clamp(1.2rem, 1rem + 0.4vw, 1.375rem);
   font-weight: 500;
-  letter-spacing: -0.03em;
-  line-height: 1.05;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
 }
 
 .job__role {
@@ -2267,23 +2260,25 @@ hr {
   color: var(--fg);
 }
 
-/* Tablet: meta | everything else. Desktop: meta | name & role | highlights & case studies. */
+/* Two columns from tablet up: logo, dates, company and role on the left; highlights and
+   case studies on the right, so no column is left empty under a short title. */
+.job__head {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
 @media (min-width: 768px) {
   .job {
-    grid-template-columns: 12rem minmax(0, 1fr);
-  }
-  .job > :nth-child(3) {
-    grid-column: 2;
+    grid-template-columns: 15rem minmax(0, 1fr);
+    gap: 1.25rem 2.5rem;
   }
 }
 
 @media (min-width: 1024px) {
   .job {
-    grid-template-columns: 12rem minmax(0, 0.75fr) minmax(0, 1.25fr);
-    gap: 1.25rem 3rem;
-  }
-  .job > :nth-child(3) {
-    grid-column: auto;
+    grid-template-columns: 19rem minmax(0, 1fr);
+    gap: 1.25rem 4rem;
   }
 }
 
@@ -2722,7 +2717,6 @@ hr {
   border-radius: 999px;
   object-fit: cover;
   object-position: 50% 25%;
-  filter: grayscale(1);
 }
 
 .post-author > .btn {

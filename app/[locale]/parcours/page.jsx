@@ -74,7 +74,7 @@ const PathPage = async ({ params }) => {
             }
           />
           <Reveal className="portrait mb-11 hidden h-64 w-52 lg:block">
-            <img src="/assets/me.webp" alt={SITE.name} className="h-full w-full object-cover" />
+            <img src="/assets/me-focus.webp" alt={SITE.name} className="h-full w-full object-cover" />
           </Reveal>
         </div>
       </section>
@@ -88,23 +88,26 @@ const PathPage = async ({ params }) => {
             const cases = (job.cases ?? []).map(getCaseStudy).filter(Boolean);
             return (
               <Reveal as="li" key={job.key} delay={i * 60} className={`job ${job.current ? "job--now" : ""}`}>
-                <div className="job__meta">
-                  {logo && <CompanyLogo logo={logo} />}
-                  <span className={`mono text-xs ${job.current ? "text-[var(--accent)]" : "text-muted"}`}>
-                    {t(`jobs.${job.key}.period`)}
-                  </span>
-                  <span className="eyebrow text-[var(--faint)]">{t(`types.${job.type}`)}</span>
+                {/* Left column: logo, dates and type, then the company and the role. */}
+                <div className="job__head">
+                  <div className="job__meta">
+                    {logo && <CompanyLogo logo={logo} />}
+                    <span className={`mono text-xs ${job.current ? "text-[var(--accent)]" : "text-muted"}`}>
+                      {t(`jobs.${job.key}.period`)}
+                    </span>
+                    <span className="eyebrow text-[var(--faint)]">{t(`types.${job.type}`)}</span>
+                  </div>
+                  <h3 className="job__title">
+                    {job.href ? (
+                      <a href={job.href} target="_blank" rel="noopener noreferrer" className="link-underline">
+                        {job.org}
+                      </a>
+                    ) : (
+                      job.org
+                    )}
+                    <span className="job__role">{t(`jobs.${job.key}.role`)}</span>
+                  </h3>
                 </div>
-                <h3 className="job__title">
-                  {job.href ? (
-                    <a href={job.href} target="_blank" rel="noopener noreferrer" className="link-underline">
-                      {job.org}
-                    </a>
-                  ) : (
-                    job.org
-                  )}
-                  <span className="job__role">{t(`jobs.${job.key}.role`)}</span>
-                </h3>
                 <div className="flex flex-col gap-5">
                   <ul className="bullet-list text-[0.95rem]">
                     {path.jobs[job.key].highlights.map((h) => (

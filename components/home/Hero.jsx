@@ -53,11 +53,11 @@ const Hero = async () => {
           {/* Desktop: the photo stretches so it starts at the badge and its caption ends with the KPIs. */}
           <div className="portrait aspect-[4/5] w-24 shrink-0 sm:w-28 lg:aspect-auto lg:min-h-0 lg:w-full lg:flex-1">
             <img
-              src="/assets/me-laptop.webp"
+              src="/assets/me-thinking.webp"
               alt={SITE.name}
               className="h-full w-full object-cover object-[50%_25%]"
-              width={640}
-              height={897}
+              width={800}
+              height={1025}
             />
           </div>
           <div className="flex flex-col gap-1">

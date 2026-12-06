@@ -169,9 +169,14 @@
         "role": "Diplôme Supérieur de Technicien en informatique"
       },
       {
-        "period": "2023 — 2026",
+        "period": "2023 — 2024",
         "place": "Institut Supérieur d'Informatique",
-        "role": "Licence puis master en génie logiciel, en cours de finalisation"
+        "role": "Licence professionnelle en génie logiciel"
+      },
+      {
+        "period": "2024 — 2026",
+        "place": "Institut Supérieur d'Informatique",
+        "role": "Master en génie logiciel"
       }
     ]
   },
@@ -361,8 +366,7 @@
       "master": {
         "degree": "Master en génie logiciel",
         "school": "Institut Supérieur d'Informatique",
-        "period": "2025 — 2026",
-        "status": "en cours de finalisation"
+        "period": "2024 — 2026"
       },
       "bachelor": {
         "degree": "Licence professionnelle en génie logiciel",

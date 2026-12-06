@@ -169,9 +169,14 @@
         "role": "Higher Technician Diploma in computer science"
       },
       {
-        "period": "2023 — 2026",
+        "period": "2023 — 2024",
         "place": "Institut Supérieur d'Informatique",
-        "role": "Bachelor's then master's in software engineering, about to be completed"
+        "role": "Professional bachelor's in software engineering"
+      },
+      {
+        "period": "2024 — 2026",
+        "place": "Institut Supérieur d'Informatique",
+        "role": "Master's in software engineering"
       }
     ]
   },
@@ -361,8 +366,7 @@
       "master": {
         "degree": "Master's in software engineering",
         "school": "Institut Supérieur d'Informatique",
-        "period": "2025 — 2026",
-        "status": "being completed"
+        "period": "2024 — 2026"
       },
       "bachelor": {
         "degree": "Professional bachelor's in software engineering",

@@ -78,7 +78,7 @@ const BlogPostPage = async ({ params }) => {
 
             {/* Who wrote this, and a way to reach out. */}
             <div className="post-author">
-              <img src="/assets/me-laptop.webp" alt="" className="post-author__photo" />
+              <img src="/assets/me-focus.webp" alt="" className="post-author__photo" />
               <div className="flex flex-col gap-1">
                 <p className="font-medium tracking-tight">{SITE.name}</p>
                 <p className="text-sm text-muted">
