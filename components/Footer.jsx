@@ -1,76 +1,63 @@
-import React from "react";
-import SectionHeader from "./SectionHeader";
-import Image from "next/image";
-import Link from "next/link";
+import { SITE } from "@lib/site";
+import { getTranslations } from "next-intl/server";
+import Arrow from "./ui/Arrow";
+import CopyEmail from "./CopyEmail";
+import MailDemo from "./MailDemo";
+import Reveal from "./ui/Reveal";
+import { richTags } from "./ui/rich";
+import { splitTitle } from "./ui/split";
 
-const socials = [
-  {
-    id: 1,
-    name: "LinkedIn",
-    link: "https://www.linkedin.com/in/muhammadguey",
-    icon: "linkedin.svg",
-  },
-  {
-    id: 2,
-    name: "Email",
-    link: "mailto:seydinag023gmail.com",
-    icon: "mailme.svg",
-  },
-];
-const Footer = () => {
+const Footer = async () => {
+  const t = await getTranslations("Contact");
+
+  const title = splitTitle(t.rich("title", richTags));
+  const demo = t.raw("demo");
+
   return (
-    <footer className="box-center glassmorphism flex flex-col md:flex-row justify-between gap-2">
-      <div className="w-full">
-        <SectionHeader
-          icon={"contact"}
-          title={"Contact Me"}
-          description={"Let's talk about your project now ! 📩"}
-        />
-        <div className="border-op p-2">
-          <ul className="space-y-2">
-            {socials.map((social, index) => {
-              return (
-                <>
-                  <li key={index}>
-                    <Link
-                      href={social.link}
-                      target="_blank"
-                      className="flex gap-2  py-1 items-center hover:translate-x-5 duration-200 "
-                    >
-                      <Image
-                        src={`/assets/socials/${social.icon}`}
-                        width={30}
-                        height={30}
-                        alt={social.name}
-                      />
-                      <span className="text-sm">{social.name}</span>
-                      <img
-                        src="/assets/ext-link.svg"
-                        alt=""
-                        className="ext-link-icon"
-                      />
-                    </Link>
-                  </li>
-                  {socials.length != social.id && <hr className="my-5" />}
-                </>
-              );
-            })}
-          </ul>
+    <footer id="contact" className="border-t border-border">
+      <div className="shell grid items-center gap-14 py-20 md:py-28 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-16">
+        <Reveal style={{ "--words": title.count }} className="flex flex-col gap-8">
+          <p className="eyebrow eyebrow-accent">{t("eyebrow")}</p>
+          <h2 className="display max-w-4xl text-[clamp(2.25rem,1.2rem+4vw,4.5rem)]">
+            {title.nodes}
+          </h2>
+          <p className="lead split-follow max-w-xl">{t("text")}</p>
+          <div className="split-follow flex flex-wrap items-center gap-3">
+            <a href={`mailto:${SITE.email}`} className="btn btn-solid">
+              {t("emailMe")}
+              <Arrow />
+            </a>
+            <CopyEmail email={SITE.email} label={t("copy")} copiedLabel={t("copied")} />
+          </div>
+        </Reveal>
+
+        <Reveal delay={150}>
+          <MailDemo email={SITE.email} labels={demo} messages={demo.messages} />
+        </Reveal>
+      </div>
+
+      <div className="shell flex flex-col gap-4 border-t border-border py-6 text-xs text-muted sm:flex-row sm:items-center sm:justify-between">
+        <p>
+          © {new Date().getFullYear()} {SITE.name}. {t("rights")}
+        </p>
+        <div className="flex items-center gap-5">
+          {SITE.socials.map((social) => (
+            <a
+              key={social.name}
+              href={social.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="link-underline hover:text-foreground"
+            >
+              {social.name}
+            </a>
+          ))}
+          <a href="#main" className="link-arrow text-xs text-muted hover:text-foreground">
+            {t("backTop")}
+            <Arrow direction="up" />
+          </a>
         </div>
       </div>
-      <Link
-        href={"https://calendly.com/mouhamadg404/discuter-de-mon-projet"}
-        className="border-op w-full flex flex-col justify-center items-center hover:bg-white bg-transparent ease-in-out duration-300 hover:text-background text-white hover:scale-[0.95]"
-      >
-        <Image
-          src={`/assets/calendly.svg`}
-          width={200}
-          height={10}
-          alt={"calendly"}
-          className="rounded-full object-cover"
-        />
-
-      </Link>
     </footer>
   );
 };

@@ -1,0 +1,417 @@
+{
+  "Meta": {
+    "title": "Ahmad GUEYE — Product Engineer · AI-native",
+    "description": "Product Engineer, co-fondateur & Founding Engineer chez Webikoo. Je conçois des produits soignés, je dirige l'IA qui les construit, et je m'assure qu'ils tiennent en production."
+  },
+  "Nav": {
+    "home": "Accueil",
+    "work": "Travaux",
+    "archive": "Archive",
+    "path": "Parcours",
+    "notes": "Notes",
+    "contact": "Contact",
+    "skip": "Aller au contenu",
+    "cta": "Me contacter",
+    "reach": "Me joindre",
+    "open": "Ouvrir le menu",
+    "close": "Fermer le menu"
+  },
+  "Language": {
+    "label": "Langue",
+    "en": "EN",
+    "fr": "FR"
+  },
+  "Theme": {
+    "toLight": "Passer en mode clair",
+    "toDark": "Passer en mode sombre"
+  },
+  "Hero": {
+    "eyebrow": "Product Engineer · AI-native",
+    "title": "Je conçois des produits soignés, je dirige l'IA qui les construit, et je m'assure qu'ils <hl>tiennent en production</hl>.",
+    "intro": "Ingénieur logiciel de formation, j'ai codé à la main pendant des années. Aujourd'hui je pars du problème, je design, je dirige les agents IA et je vérifie ce qui part en production.",
+    "role": "Co-fondateur & Founding Engineer",
+    "at": "chez",
+    "based": "Dakar, Sénégal",
+    "ctaWork": "Voir les études de cas",
+    "ctaContact": "Me contacter",
+    "stats": {
+      "projects": "projets livrés",
+      "years": "ans d'expérience pro",
+      "hackathon": "place au hackathon du Musée des Civilisations Noires"
+    }
+  },
+  "Capabilities": {
+    "eyebrow": "Ce que je fais",
+    "title": "Du problème à la production, sans perdre le <hl>soin du détail</hl>.",
+    "items": {
+      "product": {
+        "title": "Produit",
+        "text": "Je pars du problème, pas de la fonctionnalité. Je propose des alternatives quand elles servent mieux le besoin, je découpe en versions selon le budget, et je regarde l'usage réel pour itérer."
+      },
+      "design": {
+        "title": "Design",
+        "text": "Un œil exigeant sur les interfaces. Je design et prototype avec Claude, et je passe sur Figma ou Canva quand il faut aller plus loin."
+      },
+      "engineering": {
+        "title": "Ingénierie",
+        "text": "Architecture, choix des technos, web, mobile et back-office. Des années de code à la main en React, Angular, Next.js et NestJS : c'est ce qui me permet aujourd'hui de diriger l'IA qui code."
+      },
+      "production": {
+        "title": "Production",
+        "text": "Tests automatisés, typage, linters, scan des dépendances et staging avant chaque mise en ligne. Paiement et authentification testés de près, puis suivi dans la durée."
+      }
+    },
+    "proof": "Études de cas"
+  },
+  "Work": {
+    "eyebrow": "Études de cas",
+    "title": "Des produits livrés, avec <hl>mon rôle exact</hl>.",
+    "intro": "Une sélection de projets menés chez Webikoo et en perso. Pour chacun : le contexte, les contraintes, ce que j'ai fait, et ce que ça a donné.",
+    "viewCase": "Lire l'étude de cas",
+    "allWork": "Toutes les études de cas",
+    "status": {
+      "beta": "Bêta",
+      "live": "En ligne",
+      "ongoing": "En cours",
+      "award": "Primé"
+    }
+  },
+  "Method": {
+    "eyebrow": "Comment je travaille",
+    "title": "De la main à <hl>l'IA</hl>.",
+    "intro": "Mon métier a changé en quelques années. Trois projets racontent cette évolution.",
+    "steps": {
+      "hand": {
+        "era": "Avant",
+        "project": "SportsPass",
+        "text": "Apps mobiles en React Native et Expo, codées à la main, fonctionnalité par fonctionnalité. L'IA ne faisait pas encore partie de ma façon de travailler."
+      },
+      "switch": {
+        "era": "La bascule",
+        "project": "Sama Chef",
+        "text": "Seul dev sur un ERP, délais serrés. J'utilisais déjà ChatGPT et Claude pour générer des bouts de code et déboguer plus vite. Puis je passe sur Cursor : l'IA écrit directement dans le projet."
+      },
+      "native": {
+        "era": "Aujourd'hui",
+        "project": "Taalib",
+        "text": "Une plateforme menée de A à Z : réflexion, wireframes, design, puis développement en exploitant la puissance de l'IA, jusqu'à la mise en production."
+      }
+    },
+    "pipelineTitle": "Le workflow, de l'idée à la prod",
+    "pipeline": {
+      "idea": {
+        "title": "Idée",
+        "text": "Comprendre le besoin, challenger la demande, découper en versions."
+      },
+      "design": {
+        "title": "Design",
+        "text": "Prototypes avec Claude, puis Figma ou Canva pour aller plus loin."
+      },
+      "build": {
+        "title": "Construction",
+        "text": "Architecture posée, specs claires, agents IA qui exécutent."
+      },
+      "verify": {
+        "title": "Vérification",
+        "text": "Tests, revue IA croisée, linters, scans, relecture des zones critiques."
+      },
+      "ship": {
+        "title": "Production",
+        "text": "Staging, mise en ligne, suivi et corrections."
+      }
+    }
+  },
+  "ArchiveTeaser": {
+    "eyebrow": "Et aussi",
+    "title": "Plus de <hl>40</hl> réalisations : sites, e-commerce, outils métier, concepts.",
+    "more": "Et {count} autres projets dans l'archive",
+    "contexts": {
+      "webikoo": "Chez Webikoo",
+      "takeover": "Reprise",
+      "concept": "Initiative perso"
+    }
+  },
+  "PathTeaser": {
+    "eyebrow": "Parcours",
+    "title": "Ingénieur logiciel de formation, <hl>bâtisseur</hl> par habitude.",
+    "text": "Bientôt cinq ans à livrer des produits en conditions réelles, des sites vitrines aux ERP, en passant par les apps mobiles et les marketplaces.",
+    "cta": "Lire mon parcours",
+    "workTitle": "Expérience",
+    "educationTitle": "Formation",
+    "work": [
+      {
+        "period": "2022 — 2025",
+        "place": "Galsen Digital",
+        "role": "Développeur fullstack"
+      },
+      {
+        "period": "2025 — 2026",
+        "place": "Dican",
+        "role": "Développeur web en collaboration : sites web et design UX/UI"
+      },
+      {
+        "period": "Depuis 2025",
+        "place": "Webikoo",
+        "role": "Co-fondateur & Founding Engineer",
+        "current": true
+      },
+      {
+        "period": "Depuis 2025",
+        "place": "Bayān",
+        "role": "Fondateur",
+        "current": true
+      }
+    ],
+    "education": [
+      {
+        "period": "2020 — 2022",
+        "place": "École Polytechnique de Dakar",
+        "role": "Diplôme Supérieur de Technicien en informatique"
+      },
+      {
+        "period": "2023 — 2026",
+        "place": "Institut Supérieur d'Informatique",
+        "role": "Licence puis master en génie logiciel, en cours de finalisation"
+      }
+    ]
+  },
+  "Notes": {
+    "eyebrow": "Notes",
+    "title": "Ce que j'apprends en construisant.",
+    "cta": "Toutes les notes",
+    "latest": "Dernière note"
+  },
+  "Contact": {
+    "eyebrow": "Contact",
+    "title": "Un projet, une collaboration, <hl>une idée</hl> ?",
+    "text": "Écrivez-moi directement. Je réponds en général sous 24 h.",
+    "emailMe": "M'écrire",
+    "copy": "Copier",
+    "copied": "Copié",
+    "rights": "Tous droits réservés.",
+    "backTop": "Haut de page",
+    "demo": {
+      "title": "Nouveau message",
+      "to": "À",
+      "subject": "Objet",
+      "send": "Envoyer",
+      "sent": "Envoyé",
+      "messages": [
+        {
+          "subject": "Une idée d'app",
+          "body": "Bonjour Ahmad, j'ai une idée d'application et j'aimerais en discuter avec toi."
+        },
+        {
+          "subject": "Refonte de notre site",
+          "body": "Bonjour Ahmad, notre site a besoin d'une refonte. On peut en parler cette semaine ?"
+        },
+        {
+          "subject": "Product Engineer",
+          "body": "Salut Ahmad, on cherche un Product Engineer pour rejoindre notre équipe. Ton profil nous intéresse."
+        }
+      ]
+    }
+  },
+  "Case": {
+    "back": "Toutes les études de cas",
+    "role": "Mon rôle",
+    "context": "Cadre",
+    "disciplines": "Disciplines",
+    "links": "Liens",
+    "noLink": "Non public",
+    "situation": "Le contexte",
+    "work": "Ce que j'ai fait",
+    "constraints": "Contraintes",
+    "outcome": "Résultat",
+    "ai": "Avec l'IA",
+    "next": "Projet suivant"
+  },
+  "Archive": {
+    "eyebrow": "Archive",
+    "title": "Toutes les <hl>réalisations</hl>.",
+    "intro": "Sites livrés chez Webikoo, reprises, propositions créatives, collaborations et autres projets. Les projets racontés en détail sont dans les études de cas.",
+    "filterAll": "Tout",
+    "count": "{count, plural, one {# projet} other {# projets}}",
+    "visit": "Voir",
+    "status": {
+      "inProgress": "En cours",
+      "offline": "Hors ligne"
+    },
+    "confidentialTitle": "Projets confidentiels",
+    "confidentialText": "J'ai aussi travaillé sur des plateformes pour des institutions publiques. Elles sont couvertes par la confidentialité et n'apparaissent donc pas ici."
+  },
+  "WorkPage": {
+    "eyebrow": "Travaux",
+    "title": "Les projets, racontés <hl>en détail</hl>.",
+    "count": "{count, plural, one {# étude de cas} other {# études de cas}}",
+    "archiveEyebrow": "Archive",
+    "archiveTitle": "Et +{count} autres projets livrés",
+    "archiveText": "Sites vitrines, e-commerce, outils métier, concepts : la liste complète, filtrable."
+  },
+  "Groups": {
+    "webikoo": "Sites Webikoo",
+    "takeover": "Reprises",
+    "concept": "Propositions créatives",
+    "dican": "Collaborations Dican",
+    "earlier": "Autres projets"
+  },
+  "GroupNotes": {
+    "concept": "Des concepts que j'ai proposés de ma propre initiative, pas des commandes clients.",
+    "dican": "Missions ponctuelles en tant que collaborateur.",
+    "webikoo": "Développés entièrement par moi chez Webikoo."
+  },
+  "Kinds": {
+    "website": "Site vitrine",
+    "ecommerce": "E-commerce",
+    "media": "Média",
+    "portal": "Portail",
+    "tool": "Outil métier",
+    "concept": "Concept",
+    "app": "Application",
+    "handcoded": "Mes débuts en code"
+  },
+  "Disciplines": {
+    "product": "Produit",
+    "design": "Design",
+    "ai": "IA",
+    "data": "Données d'usage",
+    "mobile": "Mobile",
+    "web": "Web",
+    "payment": "Paiement",
+    "architecture": "Architecture",
+    "audit": "Audit",
+    "i18n": "Internationalisation",
+    "security": "Sécurité",
+    "ecommerce": "E-commerce",
+    "ux": "UX",
+    "erp": "ERP"
+  },
+  "Contexts": {
+    "webikoo": "Webikoo",
+    "dican": "Dican",
+    "personal": "Projet perso",
+    "freelance": "Freelance",
+    "bayan": "Bayān",
+    "school": "Projet d'école",
+    "thesis": "Mémoire de Licence Pro"
+  },
+  "Path": {
+    "eyebrow": "Parcours",
+    "title": "Ingénieur de formation, <hl>bâtisseur</hl> par habitude.",
+    "intro": "Bientôt cinq ans à livrer des produits en conditions réelles, des sites vitrines aux ERP, en passant par les apps mobiles et les marketplaces. Et une façon de travailler qui a profondément changé avec l'IA.",
+    "experienceTitle": "Expérience",
+    "educationTitle": "Formation",
+    "stackTitle": "Avec quoi je travaille",
+    "stackIntro": "Les outils et technos que je connais. Aujourd'hui, l'essentiel du code est écrit par des agents IA que je dirige et que je vérifie.",
+    "certificates": "Certifications",
+    "stack": {
+      "design": "Produit & design",
+      "ai": "Workflow IA",
+      "front": "Front-end",
+      "back": "Back-end & données",
+      "mobile": "Mobile",
+      "cms": "CMS",
+      "quality": "Qualité & production"
+    },
+    "stackQuality": [
+      "Tests automatisés",
+      "Typage",
+      "Linters",
+      "Scan des dépendances",
+      "Staging",
+      "Git & CI"
+    ],
+    "jobs": {
+      "bayan": {
+        "role": "Fondateur",
+        "period": "2025 — aujourd'hui",
+        "highlights": [
+          "Programme en ligne pour apprendre l'Islam de manière progressive",
+          "Conception et développement de Taalib, la plateforme d'apprentissage (bêta), avec l'IA"
+        ]
+      },
+      "webikoo": {
+        "role": "Co-fondateur & Founding Engineer",
+        "period": "Août 2025 — aujourd'hui",
+        "highlights": [
+          "Architecture et développement d'applications web et mobiles, du produit à la mise en ligne",
+          "Direction d'une équipe de développeurs et de designers",
+          "2e place au hackathon du Musée des Civilisations Noires"
+        ]
+      },
+      "dican": {
+        "role": "Développeur web (collaborateur)",
+        "period": "Oct. 2025 — mars 2026",
+        "highlights": [
+          "Développement de sites web",
+          "Design UX/UI avec Figma"
+        ]
+      },
+      "galsen": {
+        "role": "Développeur fullstack",
+        "period": "Juil. 2022 — Août 2025",
+        "highlights": [
+          "Plus de 30 sites sur mesure avec WordPress, Elementor, React, Angular et Node.js",
+          "Participation à la création de plusieurs applications mobiles",
+          "Formation d'une dizaine de clients et de leurs équipes à WordPress, Elementor, WooCommerce et Figma"
+        ]
+      }
+    },
+    "degrees": {
+      "master": {
+        "degree": "Master en génie logiciel",
+        "school": "Institut Supérieur d'Informatique",
+        "period": "2025 — 2026",
+        "status": "en cours de finalisation"
+      },
+      "bachelor": {
+        "degree": "Licence professionnelle en génie logiciel",
+        "school": "Institut Supérieur d'Informatique",
+        "period": "2023 — 2024"
+      },
+      "technical": {
+        "degree": "Diplôme Supérieur de Technicien en informatique",
+        "school": "École Polytechnique de Dakar",
+        "period": "2020 — 2022"
+      }
+    },
+    "certs": {
+      "js": "Algorithmes & structures de données JavaScript",
+      "responsive": "Responsive Web Design"
+    },
+    "facts": {
+      "place": "Dakar",
+      "langs": "FR / EN",
+      "status": "Disponible pour des missions"
+    },
+    "types": {
+      "fullTime": "Temps plein",
+      "collab": "Collaboration ponctuelle",
+      "alongside": "En parallèle"
+    },
+    "casesLabel": "Études de cas"
+  },
+  "Explorations": {
+    "eyebrow": "Explorations",
+    "title": "Prototypes, interfaces et <hl>expériences</hl>.",
+    "intro": "Un carnet de prototypes et d'interfaces conçus avec Claude, Figma et Canva. Les premières explorations arrivent bientôt."
+  },
+  "Blog": {
+    "eyebrow": "Notes",
+    "title": "Ce que j'apprends <hl>en construisant</hl>.",
+    "description": "Des notes sur le produit, le design et le développement à l'ère de l'IA.",
+    "empty": "Aucune note publiée pour le moment.",
+    "more": "Lire",
+    "back": "Toutes les notes",
+    "latest": "Dernière note",
+    "toc": "Sommaire",
+    "next": "Note suivante",
+    "authorText": "J'écris ici ce que j'apprends en concevant des produits et en travaillant avec l'IA au quotidien."
+  },
+  "NotFound": {
+    "eyebrow": "Erreur 404",
+    "title": "Cette page n'existe pas, <hl>ou plus</hl>.",
+    "intro": "Le lien date peut-être de l'ancienne version du site. Les projets sont toujours là : repars de l'accueil, des études de cas ou de l'archive.",
+    "home": "Retour à l'accueil"
+  }
+}
